@@ -34,3 +34,4 @@ Crossplane guides based on their level or type like 📰 Article, 📺 Video, �
 ## Misc
 
 - [Crossplane Bootstrapper](https://github.com/DevOpsHiveHQ/crossplane-bootstrapper) - Start the initial setup of Crossplane from a local Kubernetes cluster.
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
